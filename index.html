@@ -1,9 +1,144 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Cell'S middle · 细胞展台</title>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>The Cell'S middle · 细胞展台</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#162e37;font:16px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;--accent:#215f75;--fog:#d7e8ee}body.plant{--accent:#466226;--fog:#e1eccd}button,a,input{font:inherit;color:inherit}button,a{cursor:pointer;border:0;text-decoration:none;background:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px}a:hover,button:hover{color:var(--accent)}:focus-visible{outline:3px solid #3284c3;outline-offset:3px}header,nav,footer,.controls,.mark{display:flex;align-items:center;gap:24px}header,footer{justify-content:space-between;border-bottom:1px solid #162e3726;padding:16px 5vw}header{font-size:14px}.mark{font:600 23px Georgia,serif;letter-spacing:-.8px;gap:9px}.mark svg{color:var(--accent);width:40px}main{max-width:1700px;margin:auto}article{display:grid;grid-template-columns:40% 60%;min-height:calc(100svh - 80px);padding:3vh 5vw 4vh;align-items:center;overflow:hidden}small,.index{font:500 12px/1.6 ui-monospace,monospace;letter-spacing:1.3px;color:var(--accent)}h1,h2,p{margin:0}h1,h2{font:400 clamp(76px,8.5vw,150px)/.91 Georgia,'Times New Roman',serif;letter-spacing:-.065em;margin:28px 0 36px}i{color:var(--accent)}h3{font-size:26px;margin:0 0 8px}p{max-width:26em;color:#47616b;line-height:1.85;text-wrap:pretty}.cta{background:var(--accent);color:white;border-radius:44px;padding:13px 26px;gap:26px;margin-top:30px;font-weight:550}.cta:hover{color:white;filter:brightness(1.12)}figure{position:relative;margin:0;text-align:center;touch-action:pan-y pinch-zoom;user-select:none;isolation:isolate}figure:before{content:'';position:absolute;inset:0 0 50px;background:radial-gradient(closest-side,var(--fog) 42%,transparent);z-index:-1}figure img{width:100%;height:min(67vh,52vw);object-fit:contain;display:block;filter:drop-shadow(0 20px 16px #17343920)}.controls{margin-top:18px;justify-content:center}.controls button{width:46px;height:46px;border:1px solid #36596655;border-radius:50%;font-size:22px}.controls button:hover{background:var(--fog)}.index{min-width:140px}#research{padding:90px 6vw 104px;background:#12353a;color:#f7f4e7;text-align:center}#research h2{font-size:clamp(55px,7vw,116px);margin:0 0 22px}#research p{margin:12px auto;color:#c5d9d8}form{max-width:600px;display:flex;gap:8px;padding:6px 6px 6px 22px;background:#fff;color:#143237;margin:26px auto 14px;border-radius:36px}input{min-width:0;flex:1;background:transparent;border:none}form button{background:#c4e6ab;padding:0 22px;border-radius:27px}#answer a{border-bottom:1px solid #c4e6ab;margin:0 12px;color:#c4e6ab}footer{font-size:13px;color:#465861;flex-wrap:wrap}#research span{color:#c4e6ab}#examples button{padding:0 15px;color:#c4e6ab}#examples button:hover{text-decoration:underline}@media(max-width:760px){.mark{font-size:18px;gap:4px}.mark svg{width:32px}header,nav{gap:12px}header{padding:8px 4vw;font-size:13px}nav a:first-child{display:none}article{display:flex;flex-direction:column;padding:24px 5vw 44px;text-align:center;min-height:0}article>div{display:contents}h1{font-size:clamp(43px,11vw,78px);margin:12px 0 16px}h1 br{display:none}figure{order:1;width:100%}figure img{height:min(40svh,84vw)}.controls{margin:8px 0 20px;gap:12px}h3,p,.cta{order:2}h3{font-size:23px}p{font-size:15px}.cta{margin-top:18px}footer{gap:4px}#research{padding:64px 5vw}#research h2{font-size:12vw}}
-</style><header><a class="mark" href="index.html"><svg viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="21" cy="21" r="15"/><circle cx="22" cy="19" r="5"/><ellipse cx="21" cy="21" rx="21" ry="6" transform="rotate(-31 21 21)"/><circle cx="13" cy="13" r="1"/></svg>The Cell'S middle</a><nav><a href="#research">结构查询</a><a href="middle.dmg" download>下载 Mac 版</a><a href="atlas.html">项目库 ↗</a></nav></header>
-<main><article><div><small id="label"></small><h1>The Bio’s <br><i>Dynasty</i></h1><h3 id="name"></h3><p id="summary"></p><a class="cta" id="observe"></a></div><figure><img draggable="false" alt="动物细胞彩色剖面" src="cell0.small.webp" fetchpriority="high"><figcaption class="controls"><button aria-label="上一件标本" id="prev">←</button><span class="index" aria-live="polite"></span><button aria-label="下一件标本" id="next">→</button></figcaption></figure></article></main>
-<section id="research"><h2>Your Research <span>✧</span></h2><p>在本地图谱中查询结构，直接定位到模型。</p><form><input type="search" placeholder="例如，线粒体有什么作用？" aria-label="输入结构名称" required maxlength="100"><button>查询</button></form><div id="examples"><button>细胞核</button><button>线粒体</button><button>叶绿体</button></div><div id="answer" aria-live="polite"></div></section><footer>教学模型 · 颜色与尺寸仅用于区分结构<a href="middle.dmg" download>下载 macOS 14+ 版 · Apple 芯片</a></footer>
+:root{
+  --bg:#0a0e13;--surface:#10161e;--surface-2:#161e28;--surface-3:#1d2632;
+  --line:#222c39;--line-strong:#31404f;
+  --ink:#e9eef5;--sub:#9aa8bb;--dim:#6b7a8e;
+  --accent:#4da3ff;--accent-soft:#7dbdff;--accent-ink:#04121f;
+  --tint:rgba(77,163,255,.13);--tint-strong:rgba(77,163,255,.24);
+  --glow:rgba(77,163,255,.14);
+  --mono:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'PingFang SC','Noto Sans CJK SC',sans-serif;
+  --serif:Georgia,'Songti SC','Noto Serif CJK SC','Times New Roman',serif;
+  --edge:clamp(18px,5vw,72px);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+body.plant{--accent:#5fd08a;--accent-soft:#86e0a8;--accent-ink:#04170c;--tint:rgba(95,208,138,.13);--tint-strong:rgba(95,208,138,.24);--glow:rgba(95,208,138,.13)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(120% 80% at 50% 0%,var(--glow),transparent 60%)}
+h1,h2,h3,p{margin:0}
+button,a,input{font:inherit;color:inherit}
+button,a{cursor:pointer;border:0;text-decoration:none;background:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+a:hover,button:hover{color:var(--accent-soft)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+header,nav,footer,.controls,.mark{display:flex;align-items:center;gap:24px}
+header,footer{justify-content:space-between;padding:14px var(--edge)}
+header{border-bottom:1px solid var(--line);font-size:14px;position:sticky;top:0;z-index:10;
+  background:rgba(10,14,19,.86);backdrop-filter:blur(14px)}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:13px;flex-wrap:wrap;gap:12px}
+.mark{gap:10px;font-weight:700;font-size:17px;letter-spacing:-.01em;color:var(--ink)}
+.mark svg{color:var(--accent);width:32px;height:32px;transition:color .3s var(--ease)}
+nav{gap:clamp(12px,2vw,28px);color:var(--sub);flex-wrap:wrap;justify-content:flex-end}
+nav a{white-space:nowrap}
+main{max-width:1700px;margin:auto}
+article{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);min-height:calc(100svh - 73px);
+  padding:clamp(20px,4vh,48px) var(--edge);align-items:center;gap:clamp(20px,4vw,56px);overflow:hidden}
+small,.index{font:500 11px/1.6 var(--mono);letter-spacing:.16em;color:var(--accent);text-transform:uppercase}
+h1{font:400 clamp(56px,7.4vw,132px)/.94 var(--serif);letter-spacing:-.04em;margin:24px 0 30px}
+h1 i{color:var(--accent);font-style:italic}
+h3{font-size:clamp(20px,1.7vw,26px);font-weight:650;margin:0 0 10px}
+p{max-width:27em;color:var(--sub);line-height:1.85;text-wrap:pretty}
+.cta{background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:0 28px;gap:18px;margin-top:28px;
+  font-weight:650;min-height:48px;transition:background .2s var(--ease),transform .2s var(--ease)}
+.cta:hover{color:var(--accent-ink);background:var(--accent-soft);transform:translateY(-1px)}
+figure{position:relative;margin:0;text-align:center;touch-action:pan-y pinch-zoom;user-select:none;isolation:isolate;min-width:0}
+figure:before{content:'';position:absolute;inset:6% 8%;background:radial-gradient(closest-side,var(--glow),transparent);z-index:-1}
+figure img{width:100%;height:min(62vh,48vw);object-fit:contain;display:block;
+  filter:drop-shadow(0 24px 28px rgba(0,0,0,.62))}
+.controls{margin-top:18px;justify-content:center;gap:16px}
+.controls button{width:46px;height:46px;min-height:46px;border:1px solid var(--line-strong);border-radius:50%;
+  background:var(--surface-2);color:var(--ink);font-size:16px;transition:border-color .2s var(--ease),background .2s var(--ease)}
+.controls button:hover{border-color:var(--accent);background:var(--surface-3)}
+#research{padding:clamp(48px,8vh,104px) var(--edge);border-top:1px solid var(--line);max-width:960px}
+#research h2{font:400 clamp(34px,4.4vw,60px)/1.05 var(--serif);letter-spacing:-.03em;margin:12px 0 14px}
+#research h2 span{color:var(--accent)}
+#research form{display:flex;gap:10px;margin:26px 0 16px;flex-wrap:wrap}
+#research input{flex:1 1 280px;min-width:0;background:var(--surface-2);border:1px solid var(--line-strong);
+  border-radius:10px;padding:0 16px;min-height:48px;color:var(--ink)}
+#research input::placeholder{color:var(--dim)}
+#research input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px var(--tint)}
+#research form button{background:var(--accent);color:var(--accent-ink);border-radius:10px;padding:0 26px;font-weight:650}
+#research form button:hover{background:var(--accent-soft);color:var(--accent-ink)}
+#examples{display:flex;flex-wrap:wrap;gap:8px}
+#examples button{min-height:38px;padding:0 16px;border:1px solid var(--line-strong);border-radius:999px;
+  background:var(--surface-2);font-size:14px;color:var(--sub)}
+#examples button:hover{border-color:var(--accent);color:var(--accent-soft)}
+#answer{margin-top:22px;display:grid;gap:10px}
+#answer p{padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+  max-width:none;color:var(--ink);line-height:1.8}
+#answer a{justify-content:flex-start;color:var(--accent-soft);font-size:14px;font-weight:600;min-height:36px}
+#answer a:hover{text-decoration:underline}
+@media(max-width:900px){
+  article{grid-template-columns:1fr;min-height:0;padding-block:28px}
+  figure img{height:min(46vh,74vw)}
+  h1{margin:16px 0 20px}
+  .cta{margin-top:20px}
+}
+@media(max-width:600px){
+  header{gap:10px;padding-inline:16px}
+  .mark{font-size:15px}
+  nav{gap:10px;font-size:13px}
+  nav a:last-child{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="mark" href="index.html">
+    <svg viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="21" cy="21" r="15"/><circle cx="22" cy="19" r="5"/><ellipse cx="21" cy="21" rx="21" ry="6" transform="rotate(-31 21 21)"/><circle cx="13" cy="13" r="1"/></svg>The Cell'S middle
+  </a>
+  <nav>
+    <a href="#research">结构查询</a>
+    <a href="middle.dmg" download>下载 Mac 版</a>
+    <a href="atlas.html">项目库 ↗</a>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <div>
+      <small id="label"></small>
+      <h1>The Bio’s <br><i>Dynasty</i></h1>
+      <h3 id="name"></h3>
+      <p id="summary"></p>
+      <a class="cta" id="observe"></a>
+    </div>
+    <figure>
+      <img draggable="false" alt="动物细胞彩色剖面" src="cell0.small.webp" fetchpriority="high">
+      <figcaption class="controls">
+        <button aria-label="上一件标本" id="prev">←</button>
+        <span class="index" aria-live="polite"></span>
+        <button aria-label="下一件标本" id="next">→</button>
+      </figcaption>
+    </figure>
+  </article>
+</main>
+
+<section id="research">
+  <small>YOUR RESEARCH</small>
+  <h2>Your Research <span>✧</span></h2>
+  <p>在本地图谱中查询结构，直接定位到模型。</p>
+  <form>
+    <input type="search" placeholder="例如，线粒体有什么作用？" aria-label="输入结构名称" required maxlength="100">
+    <button>查询</button>
+  </form>
+  <div id="examples"><button>细胞核</button><button>线粒体</button><button>叶绿体</button></div>
+  <div id="answer" aria-live="polite"></div>
+</section>
+
+<footer>
+  <span>教学模型 · 颜色与尺寸仅用于区分结构</span>
+  <a href="middle.dmg" download>下载 macOS 14+ 版 · Apple 芯片</a>
+</footer>
+
 <script>
 const guide={"细胞核":"核膜包围着染色质和核仁。细胞核储存着细胞中大部分遗传信息。","线粒体":"内膜向内折叠形成嵴，增大反应面积。线粒体是有氧呼吸的主要场所。","粗面内质网":"蓝色膜片上的小颗粒是核糖体。它们合成的部分蛋白质进入内质网，在这里折叠和加工。","光面内质网":"表面没有附着核糖体。它参与脂质合成，在一些细胞中还储存钙离子。","高尔基体":"层叠的扁囊进一步加工和分拣蛋白质等物质，再通过囊泡把它们送往不同去处。","细胞膜":"细胞膜将细胞与外界分开，选择性地控制物质进出，也参与细胞间的信息交流。","中心体":"图中的两组短筒是中心粒。中心体组织微管，在动物细胞分裂时参与纺锤体的形成。","叶绿体":"绿色薄片层叠形成基粒。叶绿体利用光能，将二氧化碳和水转化为有机物，并释放氧气。","中央液泡":"液泡内的细胞液含有水和多种溶质。水进入液泡后形成的膨压有助于维持植物细胞的形态。","细胞壁":"细胞膜外的厚层主要由纤维素和果胶等构成，为植物细胞提供支撑和保护。","细胞质":"细胞质包含细胞质基质和多种细胞器。图中这一组显示基质、细胞骨架及散布的小囊泡。"},anchors={"细胞核":[[-0.78,0.48,1.39],[1.09,1.08,1.33]],"线粒体":[[-2.92,-1.22,0.49],[3.3,0.34,0.56]],"粗面内质网":[[-1.52,2.04,1.1],[2.59,1.31,0.95]],"光面内质网":[[2.16,0.39,0.5],[2.12,-0.47,0.5]],"高尔基体":[[1.99,-1.75,0.55],[1.35,-1.69,0.55]],"细胞膜":[[0.3,-4.16,-0.25],[-3.85,1.52,0.34]],"中心体":[[-0.09,-1.49,0.34],null],"叶绿体":[null,[2.91,-1.54,0.45]],"中央液泡":[null,[-1.36,0.21,0.8]],"细胞壁":[null,[0.15,-3.9,-0.38]],"细胞质":[[-0.55,-2.27,0],[0.62,-0.15,0]]},$=q=>document.querySelector(q),names=['动物细胞','植物细胞'],photo=$('figure img');let i=Number(new URLSearchParams(location.search).get('cell')==='1'),start
 function show(){document.body.classList.toggle('plant',!!i);photo.src='cell'+i+'.small.webp';photo.alt=names[i]+'彩色剖面';$('#name').textContent=names[i];$('#label').textContent=i?'02  /  PLANT CELL':'01  /  ANIMAL CELL';$('.index').textContent='0'+(i+1)+' / 02　·　'+(i?10:8)+' 组结构';$('#summary').textContent=i?'沿细胞壁向内，观察中央液泡的轮廓。试着在它周围找出一片绿色的叶绿体。':'从紫色的细胞核出发，沿蓝色内质网向外，寻找线粒体内膜上层层折叠的嵴。';$('#observe').textContent='观察'+names[i]+'　↗';$('#observe').href='atlas.html?cell='+i}
@@ -11,4 +146,6 @@ function swap(){i=1-i;show();try{history.replaceState(null,'','?cell='+i+locatio
 show();$('#prev').onclick=$('#next').onclick=swap;addEventListener('keydown',e=>{if(!e.repeat&&!e.altKey&&!e.metaKey&&e.target.tagName!=='INPUT'&&['ArrowRight','ArrowLeft'].includes(e.key))swap()});photo.onpointerdown=e=>{photo.setPointerCapture(e.pointerId);start=e};photo.onpointerup=e=>{if(start?.pointerId===e.pointerId&&Math.abs(e.clientX-start.clientX)>48&&Math.abs(e.clientY-start.clientY)<45)swap();start=null};photo.onpointercancel=()=>start=null
 $('#examples').onclick=e=>{if(e.target.tagName==='BUTTON'){$('input').value=e.target.textContent;$('form').requestSubmit()}}
 $('form').onsubmit=e=>{e.preventDefault();const q=$('input').value.trim(),out=$('#answer');out.replaceChildren();for(const name of Object.keys(anchors)){if(!q||!(q.includes(name)||name.includes(q)))continue;const p=document.createElement('p');p.textContent=name+' · '+guide[name];out.append(p);anchors[name].forEach((pos,k)=>{if(!pos)return;const a=document.createElement('a');a.href='atlas.html?cell='+k+'&part='+encodeURIComponent(name);a.textContent='在'+names[k]+'中定位 ↗';out.append(a)})}if(!out.childElementCount)out.textContent='未找到对应结构，请试试上面的名称。'}
-</script></html>
+</script>
+</body>
+</html>
