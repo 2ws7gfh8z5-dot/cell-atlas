@@ -267,11 +267,11 @@ body[data-page=library] .menu-panel{top:70px;right:auto;left:20px}
 .specimens,#projects,.newcards{display:contents}
 #library .card{
   display:flex;flex-direction:column;gap:12px;text-align:left;min-width:0;overflow:hidden;
-  background:var(--surface-2);box-shadow:var(--shadow-1);
-  border:1px solid var(--lib-line);border-radius:18px;padding:14px;color:var(--lib-ink);
+  background:var(--surface-2);
+  border:1px solid var(--lib-line);border-radius:var(--radius);padding:12px;color:var(--lib-ink);
   transition:transform .2s var(--ease),box-shadow .2s var(--ease),background-color .2s var(--ease);
 }
-#library .card:hover:not(:disabled){transform:translateY(-2px);background:var(--lib-strong);color:var(--lib-ink);box-shadow:var(--shadow-2)}
+#library .card:hover:not(:disabled){transform:translateY(-2px);background:var(--lib-strong);color:var(--lib-ink)}
 .card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:26px}
 .badge{font-size:11px;font-weight:600;padding:3px 10px;border-radius:var(--radius-pill);color:var(--lib-sub);background:var(--surface);border:1px solid var(--line);white-space:nowrap}
 .badge-active{background:var(--tint);color:var(--accent);border-color:rgba(173,73,41,.28)}
@@ -327,8 +327,7 @@ body[data-page=library] .menu-panel{top:70px;right:auto;left:20px}
 .panel-card{
   display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;
   background:var(--surface-2);
-  border:1px solid var(--lib-line);border-radius:18px;padding:36px 22px 22px;
-  box-shadow:var(--shadow-1);
+  border:1px solid var(--lib-line);border-radius:var(--radius);padding:28px 18px 18px;
   min-height:calc(100svh - 130px);
 }
 .greeting{font-family:var(--serif);font-size:27px;font-weight:600;letter-spacing:-.02em;min-height:1.4em;color:var(--lib-ink)}
@@ -413,7 +412,6 @@ main{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,26vw,400px);
   width:28px;height:28px;border-radius:50%;
   background:var(--surface-2);color:var(--accent-soft);
   border:1px solid var(--accent);font:var(--xs)/1 var(--mono);font-weight:700;
-  box-shadow:0 0 0 4px var(--tint),var(--shadow-1);
   transition:background .16s var(--ease),color .16s var(--ease),box-shadow .16s var(--ease);
 }
 .pin:after{content:'';position:absolute;inset:-6px;border-radius:50%}
@@ -427,8 +425,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,26vw,400px);
   position:absolute;left:var(--s2);right:var(--s2);bottom:80px;margin:0 auto;width:fit-content;
   max-width:min(560px,100%);text-align:center;
   background:var(--surface-3);border:1px solid var(--line-strong);color:var(--ink);
-  padding:8px 14px;border-radius:var(--radius-pill);font-size:var(--sm);z-index:5;
-  box-shadow:var(--shadow-1);
+  padding:8px 14px;border-radius:var(--radius);font-size:var(--sm);z-index:5;
 }
 #notice:empty{display:none}
 .hint{color:var(--dim);font-size:var(--xs);text-align:center;flex:1 1 auto;min-width:0;
@@ -1214,6 +1211,23 @@ body.bigscreen .observation p{font-size:14px}
  .class-grid{grid-template-columns:1fr}
  .prompter{width:min(320px,80vw)}
 }
+
+
+
+/* 界面收敛：保留纸墨配色，弱化纯装饰层，拉开信息层级。 */
+html{scrollbar-gutter:stable}
+body{background-image:none}
+#library .card,.panel-card,.service-card,.tool-group,.observation,.pin,#notice{box-shadow:none}
+#library .card{padding:12px}
+.panel-card{padding:28px 18px 18px;min-height:calc(100svh - 130px)}
+#library .spark{width:48px;height:48px;min-height:48px}
+#library .spark svg{width:20px;height:20px}
+#library .pill,#library #resume button{border-radius:var(--radius-s)}
+.avatar{border-radius:6px}
+.badge{border-radius:4px;padding:2px 7px}
+.viewer footer{pointer-events:none}
+.viewer footer>*{pointer-events:auto}
+
 </style>
 </head>
 <body data-page="home">
